@@ -2,7 +2,7 @@ import requests
 import random
 import time
 
-# Change this if your SentinelShield is running on a different port
+# Change this if your WAF is running on a different port
 TARGET_URL = "http://127.0.0.1:5000"
 
 # Generic, non-weaponized test payloads that trigger WAF regex rules
