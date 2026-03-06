@@ -34,7 +34,7 @@ PAYLOADS = [
     {"url": "/.env", "headers": {"User-Agent": "python-requests/2.25.1"}, "type": "Scanner Bot"}
 ]
 
-print(f"🚀 Starting SentinelShield Traffic Simulator against {TARGET_URL}...")
+print(f"🚀 Starting WAF Traffic Simulator against {TARGET_URL}...")
 print("Press Ctrl+C to stop.\n")
 
 try:
