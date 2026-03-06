@@ -56,7 +56,7 @@ try:
                 print(f"[ALLOWED] ✅ Normal traffic passed: {attack['type']}")
                 
         except requests.exceptions.ConnectionError:
-            print("❌ Connection Error. Is SentinelShield running?")
+            print("❌ Connection Error. Is WAF running?")
             break
             
         # Random delay between 0.1 and 2 seconds to make the EKG line look organic
